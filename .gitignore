@@ -1,0 +1,212 @@
+# ##############################################################################
+# FINORA PLATFORM - Enterprise .gitignore
+# Project: Finora (Fintech Microservices Architecture)
+# ##############################################################################
+
+# ==========================================
+# Operating System
+# ==========================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ==========================================
+# IDEs & Editors
+# ==========================================
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+cmake-build-*/
+atlassian-ide-plugin.xml
+
+# VS Code
+.vscode/
+!.vscode/extensions.json
+*.code-workspace
+.history/
+
+# Other Editors
+*.swp
+*.swo
+.netrwhist
+[._]*.s[a-v][a-z]
+[._]s[a-v][a-z]
+
+# ==========================================
+# Java & Maven (Backend Microservices)
+# ==========================================
+**/target/
+**/build/
+**/*.class
+**/*.war
+**/*.ear
+**/*.zip
+**/*.tar.gz
+**/*.rar
+
+# Maven Wrapper
+.mvn/wrapper/maven-wrapper.jar
+
+# Spring Boot
+**/HELP.md
+**/bin/
+
+# Logs
+**/logs/
+**/*.log
+**/log/
+spring.log
+
+# Crash dumps
+/java_error_in_*.log
+/jprof.out
+
+# ==========================================
+# Node.js & React (Frontend - Vite)
+# ==========================================
+**/node_modules/
+**/dist/
+**/build/
+**/.vite/
+**/.turbo/
+**/.next/
+**/out/
+
+# Dependency directories
+.pnp
+.pnp.js
+
+# TypeScript
+**/*.tsbuildinfo
+
+# Coverage reports
+**/coverage/
+**/htmlcov/
+
+# ==========================================
+# Python (AI Services)
+# ==========================================
+**/__pycache__/
+**/*.py[cod]
+**/*$py.class
+**/*.so
+**/.python-version
+
+# Virtual Environments
+**/.venv/
+**/venv/
+**/ENV/
+**/env/
+**/python_env/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# AI/ML Specific
+**/models/*.bin
+**/models/*.pth
+**/models/*.onnx
+**/.data/
+
+# ==========================================
+# Docker & Containers
+# ==========================================
+**/docker-data/
+**/.docker/
+docker-compose.override.yml
+*.pid
+
+# ==========================================
+# Infrastructure & Databases (Local Data)
+# ==========================================
+# PostgreSQL
+**/postgres-data/
+**/pgdata/
+
+# Redis
+**/redis-data/
+**/dump.rdb
+**/appendonly.aof
+
+# Kafka & Zookeeper
+**/kafka-logs/
+**/zookeeper-data/
+**/data/kafka/
+**/data/zookeeper/
+
+# Local Temporary Files
+**/tmp/
+**/temp/
+
+# ==========================================
+# Fintech Secrets & Security (CRITICAL)
+# ==========================================
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Spring Boot Local/Secret Config
+**/application-local.yml
+**/application-local.properties
+**/application-secrets.yml
+**/application-secrets.properties
+
+# Credentials & Keys
+**/*.pem
+**/*.key
+**/*.pub
+**/*.p12
+**/*.pfx
+**/*.crt
+**/*.csr
+**/*.jks
+**/secrets/
+**/credentials/
+**/.aws/
+**/.ssh/
+
+# JWT & API Keys
+**/jwt-secret.txt
+**/api-keys.json
+
+# ==========================================
+# Testing & Reports
+# ==========================================
+**/surefire-reports/
+**/failsafe-reports/
+**/test-results/
+**/.pytest_cache/
+**/.tox/
+**/.nox/
+**/nosetests.xml
+**/report.xml
+
+# ==========================================
+# Miscellaneous
+# ==========================================
+.project
+.classpath
+.factorypath
+.settings/
